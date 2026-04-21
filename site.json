@@ -1,0 +1,99 @@
+{
+  "label": "Amba Pratama",
+  "mark": "AP",
+  "footer": "Bandung, Indonesia · Systems engineering",
+  "nav": [
+    [
+      "About",
+      "/about/"
+    ],
+    [
+      "Work",
+      "/projects/"
+    ],
+    [
+      "Writing",
+      "/writing/"
+    ],
+    [
+      "Photography",
+      "/photography/"
+    ],
+    [
+      "Contact",
+      "/contact/"
+    ]
+  ],
+  "pages": {
+    "": {
+      "title": "Amba Pratama",
+      "intro": "I build and maintain small pieces of infrastructure. I care about what happens after a system stops behaving as expected.",
+      "body": "## Selected work\n[Log Monitor](/projects/log-monitor/) · [Storage Benchmark](/projects/storage-benchmark/) · [Homelab](/projects/homelab/)\n\nI work on reliability at Pantai Instruments. Outside work I keep a Linux homelab and make slow progress through a few rolls of film.\n\n[Experience](/experience/) · [Résumé](/resume/) · [All projects](/projects/)"
+    },
+    "about": {
+      "title": "About",
+      "intro": "I live in Bandung and work mostly below the application layer.",
+      "body": "My early work was in Linux deployments. Later I spent time with a storage research group and learned how much of the work is finding out what you measured. I’m now more interested in incident readiness and making operational tooling teachable.\n\n[Experience](/experience/) · [Résumé](/resume/)"
+    },
+    "experience": {
+      "title": "Experience",
+      "intro": "Research tooling, deployments and incident readiness.",
+      "body": "## Pantai Instruments · 2025–present\nI maintain telemetry and write restore procedures alongside the team that uses them.\n## Arunika Engineering Labs · 2023–2024\nI worked on failure injection, benchmark design and reproducible handoffs in the infrastructure lab.\n## Sela Komputasi · 2022–2023\nI helped package Linux services and wrote a checklist for testing restores on a spare host.\n\n[Résumé](/resume/)"
+    },
+    "projects": {
+      "title": "Projects",
+      "intro": "Small tools I still use or can reproduce.",
+      "body": "## [Log Monitor](/projects/log-monitor/)\nA local summary of the failures worth reading.\n## [Storage Benchmark](/projects/storage-benchmark/)\nA small record of what the disk actually did.\n## [Tiny Proxy](/projects/tiny-proxy/)\nA loopback fixture for HTTP client tests.\n## [Film Journal](/projects/film-journal/)\nContact notes with the frame order intact.\n## [Homelab](/projects/homelab/)\nA short inventory beside the recovery plan.\n## [Dotfiles](/projects/dotfiles/)\nShell and editor settings that travel well."
+    },
+    "projects/log-monitor": {
+      "title": "Log Monitor",
+      "intro": "A local summary of the failures worth reading.",
+      "body": "The monitor groups new log lines by severity and component. It works with exported files and keeps the timestamp from the input. No background daemon, account or collection service is required.\n\n[Source and usage](https://github.com/boengamba/log-monitor)\n\n[All projects](/projects/)"
+    },
+    "projects/storage-benchmark": {
+      "title": "Storage Benchmark",
+      "intro": "A small record of what the disk actually did.",
+      "body": "The runner writes bounded blocks into an expendable scratch directory, then reports separate wall times for the flush and the read. I use it to review methodology when someone shows me a single bandwidth figure.\n\n[Source and usage](https://github.com/boengamba/storage-benchmark)\n\n[All projects](/projects/)"
+    },
+    "projects/tiny-proxy": {
+      "title": "Tiny Proxy",
+      "intro": "A loopback fixture for HTTP client tests.",
+      "body": "I needed a predictable way to replay a local fixture response without standing up production infrastructure. The fixture upstream is constrained to loopback and the client always gets a bounded response.\n\n[Source and usage](https://github.com/boengamba/tiny-proxy)\n\n[All projects](/projects/)"
+    },
+    "projects/film-journal": {
+      "title": "Film Journal",
+      "intro": "Contact notes with the frame order intact.",
+      "body": "This is a CSV notebook and formatter for rolls, stock and editing notes. I use the output as a contact-sheet index before posting a gallery.\n\n[Source and usage](https://github.com/boengamba/film-journal)\n\n[All projects](/projects/)"
+    },
+    "projects/homelab": {
+      "title": "Homelab",
+      "intro": "A short inventory beside the recovery plan.",
+      "body": "An inventory reader groups devices by role and calls out missing maintenance notes. The sample includes documentation-only addresses and the restore checklist I use for test services.\n\n[Source and usage](https://github.com/boengamba/homelab)\n\n[All projects](/projects/)"
+    },
+    "projects/dotfiles": {
+      "title": "Dotfiles",
+      "intro": "Shell and editor settings that travel well.",
+      "body": "My local defaults for a terminal I may only be using for an hour. A small status helper reads the current directory and reports its repository state without making network requests.\n\n[Source and usage](https://github.com/boengamba/dotfiles)\n\n[All projects](/projects/)"
+    },
+    "writing": {
+      "title": "Writing",
+      "intro": "Notes about field work, test rigs and logs.",
+      "body": "[Amba’s notebook](https://amba-writes.vercel.app/) · [Publications](https://dev.to/negativeexposure)"
+    },
+    "photography": {
+      "title": "Photography",
+      "intro": "Film, walks and things that were about to close.",
+      "body": "I started my archive by writing frame numbers on the sleeves. The later scans are in the [photography notebook](https://amba-writes.vercel.app/photography/)."
+    },
+    "resume": {
+      "title": "Résumé",
+      "intro": "Current résumé and an earlier working copy.",
+      "body": "[Current résumé (PDF)](/documents/amba-pratama-2026.pdf) · [2024 working résumé (PDF)](/documents/amba-pratama-2024.pdf)"
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "Bandung, Indonesia",
+      "body": "I keep my public work under [boengamba](https://github.com/boengamba). I use amba@pantai.example for examples in slides and documentation."
+    }
+  }
+}
